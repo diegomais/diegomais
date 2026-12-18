@@ -69,19 +69,11 @@ I build web products end to end: fast, accessible frontends in **React and Next.
 ### 📫 Let's connect
 
 <p>
-  <a href="https://www.linkedin.com/in/diegomais">
-    <img src="https://img.shields.io/badge/LinkedIn-diegomais-0077b5?logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uODg5IDEuNjM3LTEuNjM2IDIuOTktMS42MzYgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDQuMzd2Ni4wMDd6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8+PC9zdmc+Cg==&style=for-the-badge" alt="LinkedIn">
-  </a>
+  <a href="https://www.linkedin.com/in/diegomais"><img src="https://img.shields.io/badge/LinkedIn-diegomais-0077b5?logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uODg5IDEuNjM3LTEuNjM2IDIuOTktMS42MzYgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDQuMzd2Ni4wMDd6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8+PC9zdmc+Cg==&style=for-the-badge" alt="LinkedIn"></a>
   &nbsp;&nbsp;
-  <a href="mailto:diegomais.pro@gmail.com">
-    <img src="https://img.shields.io/badge/Email-diegomais.pro%40gmail.com-d14836?logo=gmail&style=for-the-badge" alt="Email">
-  </a>
+  <a href="mailto:diegomais.pro@gmail.com"><img src="https://img.shields.io/badge/Email-diegomais.pro%40gmail.com-d14836?logo=gmail&style=for-the-badge" alt="Email"></a>
   &nbsp;&nbsp;
-  <a href="https://diegomais.github.io">
-    <img src="https://img.shields.io/badge/Website-diegomais.github.io-222?logo=githubpages&style=for-the-badge" alt="Website">
-  </a>
+  <a href="https://diegomais.github.io"><img src="https://img.shields.io/badge/Website-diegomais.github.io-222?logo=githubpages&style=for-the-badge" alt="Website"></a>
   &nbsp;&nbsp;
-  <a href="https://x.com/diegomais">
-    <img src="https://img.shields.io/badge/X-%40diegomais-000?logo=x&style=for-the-badge" alt="X">
-  </a>
+  <a href="https://x.com/diegomais"><img src="https://img.shields.io/badge/X-%40diegomais-000?logo=x&style=for-the-badge" alt="X"></a>
 </p>
