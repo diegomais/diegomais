@@ -12,18 +12,6 @@ I build web products end to end: fast, accessible frontends in **React and Next.
 
 ---
 
-### 🚀 Featured projects
-
-| Project | What it shows |
-| --- | --- |
-| [**node-js-design-patterns**](https://github.com/diegomais/node-js-design-patterns) | 13 classic object-oriented design patterns implemented in Node.js. ⭐ 100+ stars |
-| [**clean-ts-api**](https://github.com/diegomais/clean-ts-api) | A REST API in TypeScript built with TDD, Clean Architecture and SOLID principles |
-| [**gobarber-ts**](https://github.com/diegomais/gobarber-ts) | A full-stack booking platform (API, web and mobile) written in TypeScript |
-| [**twitter**](https://github.com/diegomais/twitter) | A real-time microblogging app built on GraphQL subscriptions · [live demo](https://diegomais-twitter.netlify.app) |
-| [**in-orbit**](https://github.com/diegomais/in-orbit) | A goal-tracking app with weekly progress tracking |
-
----
-
 ### 🛠️ Tech stack
 
 **Core**
